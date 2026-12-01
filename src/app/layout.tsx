@@ -1,40 +1,11 @@
 import type { Metadata } from 'next';
 import { Suspense } from 'react';
-import { Cinzel, Cormorant_Garamond, Inter, Playfair_Display } from 'next/font/google';
 import '@/styles/globals.css';
 import { Toaster } from 'react-hot-toast';
 import { GoogleAnalytics } from '@/components/seo/GoogleAnalytics';
 import { CookieConsent } from '@/components/seo/CookieConsent';
 import { OrganizationSchema, WebSiteSchema } from '@/components/seo/StructuredData';
 import { siteConfig } from '@/config/site';
-
-const display = Cinzel({
-  subsets: ['latin'],
-  variable: '--font-display',
-  display: 'swap',
-  weight: ['500', '600', '700'],
-});
-
-const heading = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-heading',
-  display: 'swap',
-  weight: ['400', '500', '600', '700'],
-});
-
-const body = Inter({
-  subsets: ['latin'],
-  variable: '--font-body',
-  display: 'swap',
-  weight: ['300', '400', '500', '600', '700'],
-});
-
-const accent = Cormorant_Garamond({
-  subsets: ['latin'],
-  variable: '--font-accent',
-  display: 'swap',
-  weight: ['400', '500', '600', '700'],
-});
 
 const gtmId = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || '';
 
@@ -103,8 +74,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${display.variable} ${heading.variable} ${body.variable} ${accent.variable}`}>
+    <html lang="en">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+          rel="stylesheet"
+        />
         <OrganizationSchema />
         <WebSiteSchema />
       </head>

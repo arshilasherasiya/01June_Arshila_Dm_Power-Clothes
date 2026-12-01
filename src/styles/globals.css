@@ -4,6 +4,10 @@
 
 @layer base {
   :root {
+    --font-display: 'Cinzel', Georgia, serif;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', system-ui, sans-serif;
+    --font-accent: 'Cormorant Garamond', Georgia, serif;
     --color-primary: #17100E;
     --color-ivory: #FFF9F4;
     --color-beige: #F8EDE4;
