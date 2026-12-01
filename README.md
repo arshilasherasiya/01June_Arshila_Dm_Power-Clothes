@@ -104,7 +104,7 @@ Because POWER CLOTHES uses Next.js App Router SSR, Server Components, Middleware
 `render.yaml` and `.node-version` (`22.12.0`) are preconfigured for Render's Node runtime (`healthCheckPath: /api/health`).
 1. Push your code to GitHub (`https://github.com/arshilasherasiya/01June_Arshila_Dm_Power-Clothes`).
 2. In Render Dashboard, click **New → Blueprint** (or **Web Service**), connect `arshilasherasiya/01June_Arshila_Dm_Power-Clothes`, and select `render.yaml`.
-3. Build command: `npm ci && npm run build` | Start command: `npm run start`.
+3. Build command: `npm ci --include=dev && npm run build` | Start command: `npm run start`.
 4. Fill in optional secret environment variables (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`, `NEXT_PUBLIC_RAZORPAY_KEY_ID`, `RAZORPAY_KEY_SECRET`, analytics keys) if connecting Supabase/Razorpay. Contact info, Google Map, GMB, Instagram, and Facebook defaults are already included.
 5. Render automatically provisions SSL/HTTPS and triggers `/api/health` verification.
 
