@@ -1,0 +1,41 @@
+# POWER CLOTHES
+
+> STYLE YOUR POWER. DEFINE YOUR STYLE.
+
+POWER CLOTHES is a contemporary Indian women's fashion and clothing e-commerce brand celebrating confidence, individuality, elegance, and comfort for modern women aged 18–40. All pricing is listed in Indian Rupees (INR / ₹).
+
+## Core Brand Identity
+- Brand Name: POWER
+- Website Name: POWER CLOTHES
+- Tagline: STYLE YOUR POWER. DEFINE YOUR STYLE.
+- Market: India
+- Currency: INR (₹)
+- Mission: Making women feel confident and stylish through fashionable, comfortable, and accessible clothing.
+
+## Clothing Categories
+- **Ethnic Wear** (`/shop/ethnic-wear`): Kurtis, Kurta Sets, Anarkali Dresses, Salwar Suits, Sarees, Lehengas
+- **Western Wear** (`/shop/western-wear`): Tops, Shirts, Dresses, Jumpsuits, Co-ord Sets, Skirts
+- **Casual Wear** (`/shop/casual-wear`): T-Shirts, Casual Tops, Jeans, Trousers, Everyday Dresses
+- **Party Wear** (`/shop/party-wear`): Party Dresses, Gowns, Designer Wear
+- **Traditional Wear** (`/shop/traditional-wear`): Festive Outfits, Wedding Collection, Traditional Sets
+- **Seasonal Collection** (`/shop/seasonal-collection`): Summer Collection, Winter Collection
+
+## Key Public Pages
+- Home: `/`
+- Shop All: `/shop/all`
+- New Arrivals: `/new-arrivals`
+- Curated Collections: `/collections`
+- Fashion Blog & Style Guides: `/blog`
+- About POWER: `/about`
+- Contact Us: `/contact`
+- Store Policies (Shipping, Returns, Privacy, Terms): `/policies`
+
+## Contact Information
+- Email: `arshilasherasiya0000@gmail.com`
+- Phone: `+91 6351798890`
+- Store Address: Survey No 30, Plot No 2/A, 150 Feet Ring Rd, Opposite Big Bazaar, Nana Mava, Rajkot, Gujarat 360001
+- Google Business Profile: https://share.google/2V3VAhg1oO9ir267w
+- Support Hours: Monday – Saturday, 10:00 AM – 7:00 PM IST
+- Instagram (`@power_.clothes`): https://www.instagram.com/power_.clothes?utm_source=qr&avpt=MmFvemN5eG1oa2Nn
+- Facebook: https://www.facebook.com/share/14wRfPrQXEa/
+- WhatsApp: https://wa.me/916351798890
