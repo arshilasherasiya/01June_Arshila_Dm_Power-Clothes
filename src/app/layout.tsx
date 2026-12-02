@@ -7,7 +7,7 @@ import { CookieConsent } from '@/components/seo/CookieConsent';
 import { OrganizationSchema, WebSiteSchema } from '@/components/seo/StructuredData';
 import { siteConfig } from '@/config/site';
 
-const gtmId = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || '';
+const gtmId = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || 'GTM-NZ4L9N36';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -78,6 +78,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());`,
+          }}
+        />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
