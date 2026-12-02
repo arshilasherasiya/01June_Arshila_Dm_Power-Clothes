@@ -51,4 +51,4 @@ services:
       - key: NEXT_PUBLIC_GOOGLE_ADS_CONVERSION_LABEL
         sync: false
       - key: NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-        sync: false
+        value: tmaeNjj6ak6wChviloJHcpYb9cW7E1Zo0cMdQxjGDII
