@@ -15,7 +15,7 @@ services:
       - key: NEXT_TELEMETRY_DISABLED
         value: "1"
       - key: NEXT_PUBLIC_SITE_URL
-        sync: false
+        value: https://power-clothes.onrender.com
       - key: NEXT_PUBLIC_CONTACT_EMAIL
         value: arshilasherasiya0000@gmail.com
       - key: NEXT_PUBLIC_CONTACT_PHONE

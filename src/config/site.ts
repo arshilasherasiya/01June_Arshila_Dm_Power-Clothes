@@ -8,7 +8,7 @@ export const siteConfig = {
   tagline: 'STYLE YOUR POWER. DEFINE YOUR STYLE.',
   description:
     'POWER CLOTHES is a contemporary Indian women’s fashion brand celebrating confidence, individuality, elegance, and comfort across ethnic, western, casual, party, traditional, and seasonal collections.',
-  url: process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://powerclothes.in',
+  url: process.env.NEXT_PUBLIC_SITE_URL || process.env.RENDER_EXTERNAL_URL || 'https://power-clothes.onrender.com',
   currency: 'INR',
   currencySymbol: '₹',
   freeShippingThreshold: 999,

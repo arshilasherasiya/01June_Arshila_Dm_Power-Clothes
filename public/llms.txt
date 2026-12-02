@@ -7,6 +7,7 @@ POWER CLOTHES is a contemporary Indian women's fashion and clothing e-commerce b
 ## Core Brand Identity
 - Brand Name: POWER
 - Website Name: POWER CLOTHES
+- Website URL: https://power-clothes.onrender.com
 - Tagline: STYLE YOUR POWER. DEFINE YOUR STYLE.
 - Market: India
 - Currency: INR (₹)
