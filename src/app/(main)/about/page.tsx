@@ -7,7 +7,7 @@ import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 export const metadata: Metadata = {
   title: 'About Us — The Story Behind POWER CLOTHES',
   description:
-    'POWER is a women’s fashion brand created to celebrate confidence, individuality, comfort and personal style.',
+    'Discover the story of POWER CLOTHES — an Indian women’s fashion brand celebrating confidence, individuality, comfort, and personal style.',
   alternates: { canonical: '/about' },
 };
 

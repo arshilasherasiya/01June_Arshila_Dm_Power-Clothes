@@ -5,7 +5,7 @@ import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Get in touch with POWER CLOTHES for order support, sizing advice, styling inquiries, and business partnerships.',
+    'Contact POWER CLOTHES in Rajkot or online for order support, sizing advice, styling inquiries, custom requests, and boutique directions.',
   alternates: { canonical: '/contact' },
 };
 

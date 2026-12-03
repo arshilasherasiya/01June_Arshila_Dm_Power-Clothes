@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     template: '%s | POWER CLOTHES',
   },
   description:
-    'Discover premium women’s fashion at POWER CLOTHES. Shop ethnic wear, western wear, casual wear, party wear, traditional wear, and seasonal collections in India.',
+    'Discover Indian women’s fashion at POWER CLOTHES — shop ethnic wear, western wear, casual essentials, party dresses, and seasonal styles online.',
   keywords: [
     'women fashion India',
     'ethnic wear',

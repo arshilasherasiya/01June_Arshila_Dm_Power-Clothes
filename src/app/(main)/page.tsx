@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     absolute: 'POWER CLOTHES — Style Your Power. Define Your Style.',
   },
   description:
-    'Explore POWER CLOTHES — premium Indian women’s clothing featuring Ethnic Wear, Western Wear, Casual Wear, Party Wear, Traditional Wear, and Seasonal Collections.',
+    'Explore POWER CLOTHES — Indian women’s clothing featuring Ethnic Wear, Western Wear, Casual Wear, Party Wear, Traditional Wear, and Seasonal Edits.',
   alternates: { canonical: '/' },
 };
 

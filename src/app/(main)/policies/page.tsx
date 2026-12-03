@@ -4,7 +4,7 @@ import { siteConfig } from '@/config/site';
 export const metadata: Metadata = {
   title: 'Store Policies — Shipping, Returns, Privacy & Terms',
   description:
-    'Read POWER CLOTHES shipping policy, 7-day returns policy, privacy practices, and terms of service.',
+    'Read POWER CLOTHES India shipping policy (free above ₹999), 7-day returns and size exchange policy, privacy practices, and terms of service.',
   alternates: { canonical: '/policies' },
 };
 
