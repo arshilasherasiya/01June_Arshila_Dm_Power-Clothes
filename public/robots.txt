@@ -1,0 +1,14 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Disallow: /account/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /wishlist
+Disallow: /order-confirmation
+Disallow: /login
+Disallow: /register
+
+Sitemap: https://power-clothes.onrender.com/sitemap.xml
+Sitemap: https://power-clothes.onrender.com/store-sitemap.xml

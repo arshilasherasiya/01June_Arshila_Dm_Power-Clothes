@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: '/sitemap.xml',
+        source: '/(sitemap|store-sitemap)\\.xml',
         headers: [
           { key: 'Content-Type', value: 'application/xml; charset=utf-8' },
           {

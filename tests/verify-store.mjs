@@ -40,8 +40,9 @@ test('Blog contains at least 6 published articles across fashion categories', ()
 
 test('Required SEO & deployment deliverables exist', () => {
   const requiredFiles = [
-    'src/app/sitemap.ts',
-    'src/app/robots.ts',
+    'public/sitemap.xml',
+    'public/store-sitemap.xml',
+    'public/robots.txt',
     'public/llms.txt',
     'supabase/schema.sql',
     'supabase/seed.sql',
@@ -55,4 +56,7 @@ test('Required SEO & deployment deliverables exist', () => {
   for (const rel of requiredFiles) {
     assert.ok(fs.existsSync(path.join(process.cwd(), rel)), `Missing file: ${rel}`);
   }
+  const sitemapXml = fs.readFileSync(path.join(process.cwd(), 'public', 'sitemap.xml'), 'utf8');
+  const urlCount = (sitemapXml.match(/<loc>/g) || []).length;
+  assert.ok(urlCount >= 48, `Expected >= 48 sitemap URLs, found ${urlCount}`);
 });
