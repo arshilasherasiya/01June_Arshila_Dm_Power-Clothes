@@ -63,6 +63,7 @@ const staticEntries = [
   { url: `${baseUrl}/`, lastmod: today, changefreq: 'daily', priority: '1.0' },
   { url: `${baseUrl}/shop/all`, lastmod: today, changefreq: 'daily', priority: '0.9' },
   { url: `${baseUrl}/new-arrivals`, lastmod: today, changefreq: 'daily', priority: '0.9' },
+  { url: `${baseUrl}/best-sellers`, lastmod: today, changefreq: 'daily', priority: '0.9' },
   { url: `${baseUrl}/collections`, lastmod: today, changefreq: 'weekly', priority: '0.85' },
   { url: `${baseUrl}/blog`, lastmod: today, changefreq: 'weekly', priority: '0.8' },
   { url: `${baseUrl}/about`, lastmod: today, changefreq: 'monthly', priority: '0.7' },

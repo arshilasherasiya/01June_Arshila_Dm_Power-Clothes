@@ -15,23 +15,32 @@ function JsonLd({ data }: JsonLdProps) {
 }
 
 export function OrganizationSchema() {
+  const sameAs = [
+    siteConfig.social.instagram,
+    siteConfig.social.facebook,
+    siteConfig.social.pinterest,
+    siteConfig.contact.googleBusinessProfile,
+  ].filter(Boolean);
+
   return (
     <JsonLd
       data={{
         '@context': 'https://schema.org',
-        '@type': 'ClothingStore',
+        '@type': ['ClothingStore', 'OnlineStore'],
+        '@id': `${siteConfig.url}/#organization`,
         name: siteConfig.websiteName,
         alternateName: siteConfig.brandName,
         url: siteConfig.url,
-        logo: `${siteConfig.url}/images/brand/power-logo.jpg`,
+        logo: {
+          '@type': 'ImageObject',
+          url: `${siteConfig.url}/images/brand/power-logo.jpg`,
+        },
+        image: `${siteConfig.url}/images/brand/power-logo.jpg`,
         telephone: siteConfig.contact.phone,
         email: siteConfig.contact.email,
+        priceRange: '₹₹',
         hasMap: siteConfig.contact.googleBusinessProfile,
-        sameAs: [
-          siteConfig.social.instagram,
-          siteConfig.social.facebook,
-          siteConfig.contact.googleBusinessProfile,
-        ],
+        sameAs,
         address: {
           '@type': 'PostalAddress',
           streetAddress: 'Survey No 30, Plot No 2/A, 150 Feet Ring Rd, Opposite Big Bazaar, Nana Mava',
@@ -40,6 +49,14 @@ export function OrganizationSchema() {
           postalCode: '360001',
           addressCountry: 'IN',
         },
+        openingHoursSpecification: [
+          {
+            '@type': 'OpeningHoursSpecification',
+            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+            opens: '10:00',
+            closes: '19:00',
+          },
+        ],
         description: siteConfig.description,
       }}
     />
@@ -52,8 +69,12 @@ export function WebSiteSchema() {
       data={{
         '@context': 'https://schema.org',
         '@type': 'WebSite',
+        '@id': `${siteConfig.url}/#website`,
         name: siteConfig.websiteName,
         url: siteConfig.url,
+        publisher: {
+          '@id': `${siteConfig.url}/#organization`,
+        },
         potentialAction: {
           '@type': 'SearchAction',
           target: `${siteConfig.url}/search?q={search_term_string}`,
@@ -90,9 +111,10 @@ export function ProductSchema({ product }: { product: Product }) {
         '@context': 'https://schema.org',
         '@type': 'Product',
         name: product.name,
-        description: product.description,
+        description: product.detailed_description || product.description,
         image: product.images,
         sku: product.sku,
+        category: product.category.replace(/-/g, ' '),
         brand: {
           '@type': 'Brand',
           name: siteConfig.brandName,
@@ -107,6 +129,9 @@ export function ProductSchema({ product }: { product: Product }) {
               ? 'https://schema.org/InStock'
               : 'https://schema.org/OutOfStock',
           itemCondition: 'https://schema.org/NewCondition',
+          seller: {
+            '@id': `${siteConfig.url}/#organization`,
+          },
         },
       }}
     />
@@ -127,10 +152,19 @@ export function ArticleSchema({ post }: { post: BlogPost }) {
         author: {
           '@type': 'Organization',
           name: post.author,
+          url: siteConfig.url,
         },
         publisher: {
           '@type': 'Organization',
           name: siteConfig.websiteName,
+          url: siteConfig.url,
+          logo: {
+            '@type': 'ImageObject',
+            url: `${siteConfig.url}/images/brand/power-logo.jpg`,
+          },
+        },
+        isPartOf: {
+          '@id': `${siteConfig.url}/#website`,
         },
         mainEntityOfPage: {
           '@type': 'WebPage',

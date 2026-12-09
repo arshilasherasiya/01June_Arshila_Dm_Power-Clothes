@@ -8,7 +8,7 @@ export const categories: Category[] = [
     id: 'cat-1',
     name: 'Ethnic Wear',
     slug: 'ethnic-wear',
-    description: 'Celebrate tradition with our exquisite ethnic collection. From handcrafted kurtis to elegant sarees, find pieces that honor heritage with a modern twist.',
+    description: 'Shop ethnic wear for women online at POWER CLOTHES — embroidered kurtis, silk kurta sets, flowing anarkali suits, salwar suits, and sarees.',
     image: 'https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -24,7 +24,7 @@ export const categories: Category[] = [
     id: 'cat-2',
     name: 'Western Wear',
     slug: 'western-wear',
-    description: 'Contemporary western fashion for the modern woman. Discover trendy tops, dresses, and co-ord sets designed for every occasion.',
+    description: 'Discover contemporary western wear for women — trendy tops, linen shirts, wrap dresses, jumpsuits, skirts, and matching co-ord sets online.',
     image: 'https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -40,7 +40,7 @@ export const categories: Category[] = [
     id: 'cat-3',
     name: 'Casual Wear',
     slug: 'casual-wear',
-    description: 'Effortless casual fashion for everyday comfort. Soft fabrics, relaxed fits, and styles that keep you looking chic all day long.',
+    description: 'Shop effortless casual wear for women — breathable cotton t-shirts, boho tops, stretch jeans, palazzo trousers, and relaxed everyday dresses.',
     image: 'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -55,7 +55,7 @@ export const categories: Category[] = [
     id: 'cat-4',
     name: 'Party Wear',
     slug: 'party-wear',
-    description: 'Make an entrance with our stunning party wear collection. From glamorous gowns to chic dresses, find your perfect evening look.',
+    description: 'Turn heads with party wear dresses for women at POWER CLOTHES — sequin bodycon dresses, floor-length velvet gowns, and designer cape outfits.',
     image: 'https://images.unsplash.com/photo-1518577915332-c2a19f149a75?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -68,7 +68,7 @@ export const categories: Category[] = [
     id: 'cat-5',
     name: 'Traditional Wear',
     slug: 'traditional-wear',
-    description: 'Timeless traditional wear for festive occasions and celebrations. Handpicked fabrics and designs that embody grace and culture.',
+    description: 'Celebrate festivals in traditional dresses for women — brocade suit sets, bridal lehengas, wedding guest outfits, and artisan handloom sets.',
     image: 'https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -81,7 +81,7 @@ export const categories: Category[] = [
     id: 'cat-6',
     name: 'Seasonal Collection',
     slug: 'seasonal-collection',
-    description: 'Fashion that moves with the seasons. Light fabrics for summer and cosy layers for winter — always in style.',
+    description: 'Shop seasonal women’s fashion at POWER CLOTHES — breezy cotton voile dresses for Indian summers and tailored wool-blend coats for crisp winters.',
     image: 'https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80',
     parent_id: null,
     subcategories: [
@@ -1075,7 +1075,7 @@ export const blogPosts: BlogPost[] = [
     id: 'blog-1',
     title: 'Top 10 Ethnic Wear Trends for the Festive Season',
     slug: 'top-10-ethnic-wear-trends-festive-season',
-    excerpt: 'Discover the hottest ethnic wear trends that are defining festive fashion. From modern anarkalis to sustainable handloom pieces, explore what is trending this season.',
+    excerpt: 'Discover the top ethnic wear trends this festive season — modern anarkalis, handloom weaves, pastel kurtas, and statement dupattas.',
     content: `
 ## The Festive Season Is Here — And So Is Fresh Ethnic Fashion
 
@@ -1229,7 +1229,7 @@ A capsule wardrobe typically consists of 30 to 40 key pieces — including tops,
     id: 'blog-4',
     title: 'Western Wear for Indian Summers: Stay Cool and Stylish',
     slug: 'western-wear-indian-summers',
-    excerpt: 'Beat the heat without compromising on style. Explore the best western wear choices for Indian summers — breathable fabrics, smart silhouettes, and cool colours.',
+    excerpt: 'Beat the Indian summer heat in style with breathable cotton, linen, and rayon western wear — silhouettes, colours, and outfit tips.',
     content: `
 ## Dressing for Indian Summers: Fashion That Beats the Heat
 

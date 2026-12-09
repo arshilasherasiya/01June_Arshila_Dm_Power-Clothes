@@ -8,6 +8,13 @@ export const metadata: Metadata = {
   description:
     'Read fashion articles, ethnic wear styling guides, capsule wardrobe tips, and seasonal outfit inspiration on the POWER CLOTHES blog.',
   alternates: { canonical: '/blog' },
+  openGraph: {
+    type: 'website',
+    url: '/blog',
+    title: 'POWER Fashion Journal — Trends, Styling Tips & Guides | POWER CLOTHES',
+    description:
+      'Read fashion articles, ethnic wear styling guides, capsule wardrobe tips, and seasonal outfit inspiration on the POWER CLOTHES blog.',
+  },
 };
 
 export default async function BlogPage() {

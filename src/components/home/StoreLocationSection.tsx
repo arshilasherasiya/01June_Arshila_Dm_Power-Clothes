@@ -12,7 +12,7 @@ export function StoreLocationSection() {
             Visit Our Rajkot Store
           </h2>
           <p className="text-primary-500 text-sm">
-            Experience our latest ethnic, western, casual, and festive collections in person on 150 Feet Ring Road, Rajkot.
+            Explore our women’s clothing and ethnic wear store in Rajkot on 150 Feet Ring Road — curated kurtis, western wear, casuals, and festive styles.
           </p>
         </div>
 

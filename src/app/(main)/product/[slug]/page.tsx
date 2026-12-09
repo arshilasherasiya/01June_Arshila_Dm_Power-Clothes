@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { getProductDetails, listProducts, listReviewsForProduct } from '@/lib/store-data';
 import { ProductDetailClient } from '@/components/product/ProductDetailClient';
 import { BreadcrumbSchema, ProductSchema } from '@/components/seo/StructuredData';
+import { buildProductMetaDescription, formatCategoryTitle } from '@/lib/seo';
 
 interface ProductPageProps {
   params: Promise<{ slug: string }>;
@@ -13,16 +14,19 @@ export async function generateMetadata({ params }: ProductPageProps): Promise<Me
   const product = await getProductDetails(slug);
 
   if (!product) {
-    return { title: 'Product Not Found' };
+    return { title: 'Product Not Found', robots: { index: false, follow: false } };
   }
 
+  const description = buildProductMetaDescription(product);
   return {
     title: product.name,
-    description: product.description,
+    description,
     alternates: { canonical: `/product/${product.slug}` },
     openGraph: {
+      type: 'website',
+      url: `/product/${product.slug}`,
       title: `${product.name} | POWER CLOTHES`,
-      description: product.description,
+      description,
       images: product.images.length > 0 ? [{ url: product.images[0], alt: product.name }] : undefined,
     },
   };
@@ -50,7 +54,7 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
         items={[
           { name: 'Home', url: '/' },
           { name: 'Shop', url: '/shop/all' },
-          { name: product.category.replace(/-/g, ' '), url: `/shop/${product.category}` },
+          { name: formatCategoryTitle(product.category), url: `/shop/${product.category}` },
           { name: product.name, url: `/product/${product.slug}` },
         ]}
       />

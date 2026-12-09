@@ -584,7 +584,7 @@ export function ProductDetailClient({
                         {new Date(rev.created_at).toLocaleDateString('en-IN')}
                       </span>
                     </div>
-                    <h4 className="font-medium text-charcoal mb-1">{rev.title}</h4>
+                    <h3 className="font-medium text-charcoal mb-1">{rev.title}</h3>
                     <p className="text-sm text-primary-600 mb-2">{rev.comment}</p>
                     <p className="text-xs text-primary-400">— {rev.user_name}</p>
                   </div>

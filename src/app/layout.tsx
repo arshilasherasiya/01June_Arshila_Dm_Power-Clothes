@@ -7,7 +7,8 @@ import { CookieConsent } from '@/components/seo/CookieConsent';
 import { OrganizationSchema, WebSiteSchema } from '@/components/seo/StructuredData';
 import { siteConfig } from '@/config/site';
 
-const gtmId = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || 'GTM-NZ4L9N36';
+const primaryGtmId = process.env.NEXT_PUBLIC_GTM_CONTAINER_ID || 'GTM-NZ4L9N36';
+const gtmIds = Array.from(new Set([primaryGtmId, 'GTM-PSSWXQ67'].filter(Boolean)));
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -30,13 +31,9 @@ export const metadata: Metadata = {
   creator: 'POWER CLOTHES',
   publisher: 'POWER CLOTHES',
   formatDetection: { telephone: false },
-  alternates: {
-    canonical: '/',
-  },
   openGraph: {
     type: 'website',
     locale: 'en_IN',
-    url: '/',
     siteName: 'POWER CLOTHES',
     title: 'POWER CLOTHES — Style Your Power. Define Your Style.',
     description:
@@ -84,7 +81,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7715643888696835"
           crossOrigin="anonymous"
         />
-        <script async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} />
+        {gtmIds.map((id) => (
+          <script
+            key={`gtm-script-${id}`}
+            async
+            src={`https://www.googletagmanager.com/gtm.js?id=${id}`}
+          />
+        ))}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());`,
@@ -101,16 +104,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <WebSiteSchema />
       </head>
       <body className="antialiased bg-beige text-charcoal">
-        {gtmId && (
-          <noscript>
+        {gtmIds.map((id) => (
+          <noscript key={`gtm-noscript-${id}`}>
             <iframe
-              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+              src={`https://www.googletagmanager.com/ns.html?id=${id}`}
               height="0"
               width="0"
               style={{ display: 'none', visibility: 'hidden' }}
             />
           </noscript>
-        )}
+        ))}
         <Suspense fallback={null}>
           <GoogleAnalytics />
         </Suspense>

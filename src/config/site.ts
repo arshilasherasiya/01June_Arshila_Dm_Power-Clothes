@@ -30,7 +30,7 @@ export const siteConfig = {
       process.env.NEXT_PUBLIC_INSTAGRAM_URL ||
       'https://www.instagram.com/power_.clothes?utm_source=qr&avpt=MmFvemN5eG1oa2Nn',
     facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL || 'https://www.facebook.com/share/14wRfPrQXEa/',
-    pinterest: process.env.NEXT_PUBLIC_PINTEREST_URL || 'https://pinterest.com/powerclothes_placeholder',
+    pinterest: process.env.NEXT_PUBLIC_PINTEREST_URL || '',
     whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_URL || 'https://wa.me/916351798890',
   },
 };

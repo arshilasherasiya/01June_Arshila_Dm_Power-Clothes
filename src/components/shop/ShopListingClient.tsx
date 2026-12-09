@@ -225,9 +225,9 @@ export function ShopListingClient({
       {/* Category (shown on /shop/all) */}
       {!currentCategory && (
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
             Category
-          </h3>
+          </h2>
           <div className="space-y-2">
             {categories.map((cat) => (
               <label key={cat.id} className="flex items-center gap-2.5 text-sm cursor-pointer">
@@ -247,9 +247,9 @@ export function ShopListingClient({
       {/* Subcategory / Product Type */}
       {availableSubcategories.length > 0 && (
         <div>
-          <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+          <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
             Product Type
-          </h3>
+          </h2>
           <div className="flex flex-wrap gap-1.5">
             <button
               type="button"
@@ -284,9 +284,9 @@ export function ShopListingClient({
 
       {/* Sizes */}
       <div>
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
           Size
-        </h3>
+        </h2>
         <div className="flex flex-wrap gap-2">
           {ALL_SIZES.map((size) => (
             <button
@@ -307,9 +307,9 @@ export function ShopListingClient({
 
       {/* Colors */}
       <div>
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
           Color
-        </h3>
+        </h2>
         <div className="flex flex-wrap gap-2">
           {availableColors.map((c) => {
             const active = selectedColors.includes(c.name);
@@ -338,9 +338,9 @@ export function ShopListingClient({
 
       {/* Price Range */}
       <div>
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
           Price Range
-        </h3>
+        </h2>
         <div className="space-y-2">
           {PRICE_RANGES.map((range) => {
             const active = priceRange?.min === range.min && priceRange?.max === range.max;
@@ -371,9 +371,9 @@ export function ShopListingClient({
 
       {/* Discount */}
       <div>
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
           Discount
-        </h3>
+        </h2>
         <div className="space-y-2">
           {[10, 20, 25].map((pct) => (
             <label key={pct} className="flex items-center gap-2.5 text-sm cursor-pointer">
@@ -392,9 +392,9 @@ export function ShopListingClient({
 
       {/* Availability */}
       <div>
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
+        <h2 className="text-xs font-semibold uppercase tracking-wider text-charcoal mb-3">
           Availability
-        </h3>
+        </h2>
         <label className="flex items-center gap-2.5 text-sm cursor-pointer">
           <input
             type="checkbox"
@@ -415,7 +415,7 @@ export function ShopListingClient({
         {bannerImage && (
           <Image
             src={bannerImage}
-            alt={pageTitle}
+            alt={`${pageTitle} — POWER CLOTHES women’s fashion`}
             fill
             priority
             sizes="100vw"
@@ -540,6 +540,7 @@ export function ShopListingClient({
 
           {/* Product Grid */}
           <div className="flex-1 min-w-0">
+            <h2 className="sr-only">{pageTitle} Catalog</h2>
             {visibleProducts.length === 0 ? (
               <div className="bg-white rounded-xl p-12 text-center shadow-soft">
                 <h2 className="font-heading text-2xl text-charcoal mb-2">No matching styles found</h2>

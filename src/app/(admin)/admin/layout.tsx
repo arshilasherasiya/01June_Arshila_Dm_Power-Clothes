@@ -1,9 +1,15 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ShieldAlert } from 'lucide-react';
 import { getCurrentUser } from '@/lib/auth';
 import { AdminSidebar } from '@/components/admin/AdminSidebar';
+import { createNoIndexMetadata } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
+export const metadata: Metadata = createNoIndexMetadata(
+  'Admin Portal',
+  'POWER CLOTHES store administration dashboard.'
+);
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
   const user = await getCurrentUser();

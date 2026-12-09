@@ -16,11 +16,18 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'POWER CLOTHES — Style Your Power. Define Your Style.',
+    absolute: 'POWER CLOTHES — Women’s Clothing Online India',
   },
   description:
-    'Explore POWER CLOTHES — Indian women’s clothing featuring Ethnic Wear, Western Wear, Casual Wear, Party Wear, Traditional Wear, and Seasonal Edits.',
+    'Shop women’s clothing online in India at POWER CLOTHES — ethnic wear, kurtis, western dresses, casual wear, party gowns, and festive styles.',
   alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    url: '/',
+    title: 'POWER CLOTHES — Women’s Clothing Online India',
+    description:
+      'Shop women’s clothing online in India at POWER CLOTHES — ethnic wear, kurtis, western dresses, casual wear, party gowns, and festive styles.',
+  },
 };
 
 export default function HomePage() {
@@ -69,7 +76,7 @@ export default function HomePage() {
         title="Best Sellers"
         subtitle="Wardrobe favourites loved for their timeless cuts and comfort."
         products={bestSellers}
-        viewAllLink="/shop/all?sort=popularity"
+        viewAllLink="/best-sellers"
         viewAllText="Shop Best Sellers"
         bgColor="bg-beige"
       />

@@ -12,7 +12,7 @@ export function HeroSection() {
       <div className="absolute inset-0">
         <Image
           src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1920&q=85"
-          alt="POWER CLOTHES — Fashion that empowers"
+          alt="POWER CLOTHES — Contemporary Indian women’s ethnic and western fashion"
           fill
           priority
           sizes="100vw"

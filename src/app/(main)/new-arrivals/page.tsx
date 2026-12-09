@@ -6,8 +6,15 @@ import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 export const metadata: Metadata = {
   title: 'New Arrivals — Latest Women’s Fashion',
   description:
-    'Discover the newest arrivals at POWER CLOTHES. Fresh silhouettes in ethnic wear, western wear, party dresses, and seasonal fashion.',
+    'Shop the latest new arrivals in women’s clothing at POWER CLOTHES — fresh ethnic wear, western tops, dresses, co-ord sets, and seasonal picks.',
   alternates: { canonical: '/new-arrivals' },
+  openGraph: {
+    type: 'website',
+    url: '/new-arrivals',
+    title: 'New Arrivals — Latest Women’s Fashion | POWER CLOTHES',
+    description:
+      'Shop the latest new arrivals in women’s clothing at POWER CLOTHES — fresh ethnic wear, western tops, dresses, co-ord sets, and seasonal picks.',
+  },
 };
 
 export default async function NewArrivalsPage() {

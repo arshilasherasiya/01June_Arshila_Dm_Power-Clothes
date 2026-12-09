@@ -9,10 +9,16 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async rewrites() {
+    return [
+      { source: '/Sitemap.xml', destination: '/sitemap.xml' },
+      { source: '/sitemaps.xml', destination: '/sitemap.xml' },
+    ];
+  },
   async headers() {
     return [
       {
-        source: '/(sitemap|store-sitemap)\\.xml',
+        source: '/(sitemap|Sitemap|sitemaps|store-sitemap)\\.xml',
         headers: [
           { key: 'Content-Type', value: 'application/xml; charset=utf-8' },
           {
@@ -34,7 +40,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/(.*)',
+        source: '/:path((?!sitemap\\.xml|Sitemap\\.xml|sitemaps\\.xml|store-sitemap\\.xml|robots\\.txt).*)',
         headers: [
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },

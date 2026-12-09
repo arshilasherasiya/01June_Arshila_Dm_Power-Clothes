@@ -3,10 +3,17 @@ import { ContactFormClient } from '@/components/contact/ContactFormClient';
 import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
-  title: 'Contact Us',
+  title: 'Contact POWER CLOTHES Rajkot — Store & Support',
   description:
-    'Contact POWER CLOTHES in Rajkot or online for order support, sizing advice, styling inquiries, custom requests, and boutique directions.',
+    'Visit POWER CLOTHES, a women’s clothing store on 150 Feet Ring Rd, Rajkot, Gujarat, or contact us online for ethnic wear and order support.',
   alternates: { canonical: '/contact' },
+  openGraph: {
+    type: 'website',
+    url: '/contact',
+    title: 'Contact POWER CLOTHES Rajkot — Store & Support | POWER CLOTHES',
+    description:
+      'Visit POWER CLOTHES, a women’s clothing store on 150 Feet Ring Rd, Rajkot, Gujarat, or contact us online for ethnic wear and order support.',
+  },
 };
 
 export default function ContactPage() {

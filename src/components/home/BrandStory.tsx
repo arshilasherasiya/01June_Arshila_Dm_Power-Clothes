@@ -33,7 +33,7 @@ export function BrandStory() {
             <div className="relative aspect-[4/5] rounded-xl overflow-hidden">
               <Image
                 src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
-                alt="POWER brand story"
+                alt="POWER CLOTHES women’s fashion boutique editorial style"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 className="object-cover"
@@ -70,7 +70,7 @@ export function BrandStory() {
                 <div className="w-12 h-12 bg-rose/10 rounded-full flex items-center justify-center mx-auto mb-4">
                   <item.icon size={22} className="text-rose" />
                 </div>
-                <h4 className="font-heading text-base text-charcoal mb-1">{item.title}</h4>
+                <h3 className="font-heading text-base text-charcoal mb-1">{item.title}</h3>
                 <p className="text-xs text-primary-400">{item.desc}</p>
               </motion.div>
             ))}

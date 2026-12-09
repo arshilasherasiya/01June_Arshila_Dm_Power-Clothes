@@ -11,7 +11,7 @@ export function PromoBanner() {
         <div className="relative min-h-[400px] md:min-h-[500px]">
           <Image
             src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=900&q=80"
-            alt="Ethnic Collection"
+            alt="POWER CLOTHES festive ethnic wear collection — kurtis, sarees, and lehengas"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"
@@ -35,7 +35,7 @@ export function PromoBanner() {
         <div className="relative min-h-[400px] md:min-h-[500px]">
           <Image
             src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=900&q=80"
-            alt="Western Collection"
+            alt="POWER CLOTHES modern western wear collection for women"
             fill
             sizes="(max-width: 768px) 100vw, 50vw"
             className="object-cover"

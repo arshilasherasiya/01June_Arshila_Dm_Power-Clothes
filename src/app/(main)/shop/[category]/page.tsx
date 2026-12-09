@@ -14,27 +14,40 @@ export async function generateMetadata({ params }: ShopCategoryPageProps): Promi
   const allCategories = await listCategories();
 
   if (category === 'all') {
+    const title = 'Shop All Women’s Clothing Online';
+    const description =
+      'Explore the full POWER CLOTHES women’s fashion collection online — shop ethnic kurtis, western dresses, casual wear, party gowns, and sarees.';
     return {
-      title: 'Shop All Women’s Clothing',
-      description:
-        'Browse the complete POWER CLOTHES collection — ethnic wear, western wear, casual wear, party wear, traditional wear, and seasonal fashion.',
+      title,
+      description,
       alternates: { canonical: '/shop/all' },
+      openGraph: {
+        type: 'website',
+        url: '/shop/all',
+        title: `${title} | POWER CLOTHES`,
+        description,
+      },
     };
   }
 
   const found = allCategories.find((c) => c.slug === category);
   if (!found) {
-    return { title: 'Collection Not Found' };
+    return { title: 'Collection Not Found', robots: { index: false, follow: false } };
   }
 
+  const title = `${found.name} for Women`;
   return {
-    title: `${found.name} for Women`,
+    title,
     description: found.description,
     alternates: { canonical: `/shop/${found.slug}` },
     openGraph: {
-      title: `${found.name} | POWER CLOTHES`,
+      type: 'website',
+      url: `/shop/${found.slug}`,
+      title: `${title} | POWER CLOTHES`,
       description: found.description,
-      images: found.image ? [{ url: found.image }] : undefined,
+      images: found.image
+        ? [{ url: found.image, alt: `${found.name} for Women — POWER CLOTHES` }]
+        : undefined,
     },
   };
 }

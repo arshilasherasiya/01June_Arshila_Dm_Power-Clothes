@@ -1,16 +1,30 @@
 import type { Metadata } from 'next';
 import { siteConfig } from '@/config/site';
+import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
   title: 'Store Policies — Shipping, Returns, Privacy & Terms',
   description:
     'Read POWER CLOTHES India shipping policy (free above ₹999), 7-day returns and size exchange policy, privacy practices, and terms of service.',
   alternates: { canonical: '/policies' },
+  openGraph: {
+    type: 'website',
+    url: '/policies',
+    title: 'Store Policies — Shipping, Returns, Privacy & Terms | POWER CLOTHES',
+    description:
+      'Read POWER CLOTHES India shipping policy (free above ₹999), 7-day returns and size exchange policy, privacy practices, and terms of service.',
+  },
 };
 
 export default function PoliciesPage() {
   return (
     <div className="pt-28 md:pt-36 pb-20 bg-beige min-h-screen">
+      <BreadcrumbSchema
+        items={[
+          { name: 'Home', url: '/' },
+          { name: 'Store Policies', url: '/policies' },
+        ]}
+      />
       <div className="container-custom section-padding max-w-4xl space-y-8">
         <div>
           <p className="text-rose text-xs tracking-[0.3em] uppercase mb-2">Customer Information</p>

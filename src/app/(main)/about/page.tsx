@@ -5,10 +5,17 @@ import { Sparkles, Heart, ShieldCheck, Compass, ArrowRight } from 'lucide-react'
 import { BreadcrumbSchema } from '@/components/seo/StructuredData';
 
 export const metadata: Metadata = {
-  title: 'About Us — The Story Behind POWER CLOTHES',
+  title: 'About POWER CLOTHES — Indian Women’s Fashion Brand',
   description:
     'Discover the story of POWER CLOTHES — an Indian women’s fashion brand celebrating confidence, individuality, comfort, and personal style.',
   alternates: { canonical: '/about' },
+  openGraph: {
+    type: 'website',
+    url: '/about',
+    title: 'About POWER CLOTHES — Indian Women’s Fashion Brand | POWER CLOTHES',
+    description:
+      'Discover the story of POWER CLOTHES — an Indian women’s fashion brand celebrating confidence, individuality, comfort, and personal style.',
+  },
 };
 
 export default function AboutPage() {
@@ -53,7 +60,7 @@ export default function AboutPage() {
             <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-beige-100">
               <Image
                 src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=700&q=80"
-                alt="POWER Ethnic Collection"
+                alt="POWER CLOTHES Indian ethnic wear collection"
                 fill
                 sizes="(max-width: 1024px) 50vw, 25vw"
                 className="object-cover"
@@ -62,7 +69,7 @@ export default function AboutPage() {
             <div className="relative aspect-[3/4] rounded-xl overflow-hidden bg-beige-100 mt-8">
               <Image
                 src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&q=80"
-                alt="POWER Western Collection"
+                alt="POWER CLOTHES modern western wear collection"
                 fill
                 sizes="(max-width: 1024px) 50vw, 25vw"
                 className="object-cover"

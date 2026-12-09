@@ -11,6 +11,13 @@ export const metadata: Metadata = {
   description:
     'Explore POWER CLOTHES curated collections — from handcrafted ethnic silhouettes and festive wedding ensembles to effortless western and seasonal wear.',
   alternates: { canonical: '/collections' },
+  openGraph: {
+    type: 'website',
+    url: '/collections',
+    title: 'Curated Collections | POWER CLOTHES',
+    description:
+      'Explore POWER CLOTHES curated collections — from handcrafted ethnic silhouettes and festive wedding ensembles to effortless western and seasonal wear.',
+  },
 };
 
 export default async function CollectionsPage() {

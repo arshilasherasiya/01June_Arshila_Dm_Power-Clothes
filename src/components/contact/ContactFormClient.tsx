@@ -126,14 +126,16 @@ export function ContactFormClient() {
               >
                 <Facebook size={15} /> Facebook
               </a>
-              <a
-                href={siteConfig.social.pinterest}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 px-3.5 py-2 bg-beige-50 hover:bg-rose hover:text-white rounded-lg text-xs font-medium transition-colors"
-              >
-                <Bookmark size={15} /> Pinterest
-              </a>
+              {siteConfig.social.pinterest && (
+                <a
+                  href={siteConfig.social.pinterest}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 bg-beige-50 hover:bg-rose hover:text-white rounded-lg text-xs font-medium transition-colors"
+                >
+                  <Bookmark size={15} /> Pinterest
+                </a>
+              )}
               <a
                 href={siteConfig.social.whatsapp}
                 target="_blank"

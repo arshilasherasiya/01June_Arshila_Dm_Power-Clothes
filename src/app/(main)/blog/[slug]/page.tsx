@@ -6,6 +6,7 @@ import { Calendar, User, ChevronRight, ArrowLeft } from 'lucide-react';
 import { getBlogPostBySlug, listBlogPosts } from '@/lib/store-data';
 import { ShareButtons } from '@/components/blog/ShareButtons';
 import { ArticleSchema, BreadcrumbSchema } from '@/components/seo/StructuredData';
+import { clampMetaDescription } from '@/lib/seo';
 
 interface BlogDetailPageProps {
   params: Promise<{ slug: string }>;
@@ -14,18 +15,24 @@ interface BlogDetailPageProps {
 export async function generateMetadata({ params }: BlogDetailPageProps): Promise<Metadata> {
   const { slug } = await params;
   const post = await getBlogPostBySlug(slug);
-  if (!post) return { title: 'Article Not Found' };
+  if (!post) {
+    return { title: 'Article Not Found', robots: { index: false, follow: false } };
+  }
 
+  const description = clampMetaDescription(post.excerpt);
   return {
     title: post.title,
-    description: post.excerpt,
+    description,
     keywords: post.tags,
     alternates: { canonical: `/blog/${post.slug}` },
     openGraph: {
       type: 'article',
+      url: `/blog/${post.slug}`,
       title: post.title,
-      description: post.excerpt,
+      description,
       publishedTime: post.published_at,
+      modifiedTime: post.updated_at,
+      authors: [post.author],
       images: post.featured_image ? [{ url: post.featured_image, alt: post.title }] : undefined,
     },
   };

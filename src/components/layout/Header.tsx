@@ -298,7 +298,7 @@ export function Header() {
                 <Link href="/wishlist" className="flex items-center gap-3 py-2.5 text-charcoal hover:text-rose">
                   <Heart size={18} /> Wishlist ({wishlistCount})
                 </Link>
-                <Link href="/admin" className="flex items-center gap-3 py-2.5 text-primary-500 hover:text-rose text-sm">
+                <Link href="/admin" rel="nofollow" className="flex items-center gap-3 py-2.5 text-primary-500 hover:text-rose text-sm">
                   <Shield size={16} /> Admin Portal
                 </Link>
                 <div className="pt-3 mt-2 border-t border-beige-200">
