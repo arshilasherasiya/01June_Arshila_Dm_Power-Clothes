@@ -13,6 +13,9 @@ const nextConfig: NextConfig = {
     return [
       { source: '/Sitemap.xml', destination: '/sitemap.xml' },
       { source: '/sitemaps.xml', destination: '/sitemap.xml' },
+      { source: '/Robot.txt', destination: '/robots.txt' },
+      { source: '/Robots.txt', destination: '/robots.txt' },
+      { source: '/robot.txt', destination: '/robots.txt' },
     ];
   },
   async headers() {
@@ -29,7 +32,7 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/robots.txt',
+        source: '/(robots|Robots|robot|Robot)\\.txt',
         headers: [
           { key: 'Content-Type', value: 'text/plain; charset=utf-8' },
           {
@@ -40,7 +43,8 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        source: '/:path((?!sitemap\\.xml|Sitemap\\.xml|sitemaps\\.xml|store-sitemap\\.xml|robots\\.txt).*)',
+        source:
+          '/:path((?!sitemap\\.xml|Sitemap\\.xml|sitemaps\\.xml|store-sitemap\\.xml|robots\\.txt|Robots\\.txt|robot\\.txt|Robot\\.txt).*)',
         headers: [
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'X-Content-Type-Options', value: 'nosniff' },

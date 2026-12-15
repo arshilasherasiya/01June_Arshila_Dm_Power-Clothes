@@ -100,7 +100,7 @@ const xml = [
 ].join('\n');
 
 const robotsTxt = [
-  'User-Agent: *',
+  'User-agent: *',
   'Allow: /',
   'Disallow: /admin/',
   'Disallow: /api/',
