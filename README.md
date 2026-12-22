@@ -110,7 +110,7 @@ Because POWER CLOTHES uses Next.js App Router SSR, Server Components, Middleware
 
 ### Option 3: Deploy to Railway
 `railway.json` is preconfigured for Nixpacks SSR builds.
-1. Push your code to GitHub.
+1. Push your code to GitHub..
 2. In Railway, click **New Project → Deploy from GitHub repo**.
 3. Railway detects `railway.json` (`npm ci && npm run build` and `npm run start`).
 4. Add your environment variables under **Variables** and generate a public domain under **Settings → Networking** (HTTPS included automatically).
