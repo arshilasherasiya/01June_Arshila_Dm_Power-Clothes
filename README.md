@@ -49,7 +49,7 @@ A production-ready, full-stack women's fashion e-commerce platform built with Ne
 
 ## Project Setup
 
-### 1. Install Dependencies
+### 1. Install Dependencies.
 ```bash
 npm install
 ```
