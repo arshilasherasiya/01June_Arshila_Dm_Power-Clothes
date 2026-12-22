@@ -96,7 +96,7 @@ git push -u origin main
 
 ---
 
-## Production Deployment Instructions
+## Production Deployment Instructions.
 
 Because POWER CLOTHES uses Next.js App Router SSR, Server Components, Middleware, and API Route Handlers (`/api/checkout`, `/api/payment/verify`, `/api/orders`, `/api/admin/*`, `/api/health`), deploy using **Node.js SSR support** (never static-only export).
 
