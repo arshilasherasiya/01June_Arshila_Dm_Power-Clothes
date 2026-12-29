@@ -23,9 +23,6 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
   const { addItem } = useCartStore();
   const wishlisted = mounted ? isInWishlist(product.id) : false;
 
-  const currentImage =
-    isHovered && product.images.length > 1 ? product.images[1] : product.images[0];
-
   const handleQuickAddClick = (e: React.MouseEvent) => {
     e.preventDefault();
     e.stopPropagation();
@@ -64,11 +61,11 @@ export function ProductCard({ product, priority = false }: ProductCardProps) {
         {/* Image Container */}
         <div className="relative aspect-[3/4] bg-beige-100 rounded-lg overflow-hidden mb-3">
           <Image
-            src={currentImage}
+            src={product.images[0]}
             alt={`${product.name} — ${product.category.replace(/-/g, ' ')}`}
             fill
             sizes="(max-width: 640px) 50vw, (max-width: 1024px) 33vw, 25vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            className="object-cover"
             priority={priority}
           />
 
