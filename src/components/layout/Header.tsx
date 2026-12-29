@@ -165,30 +165,6 @@ export function Header() {
 
             {/* Right icons */}
             <div className="flex items-center gap-1 md:gap-2">
-              <a
-                href={siteConfig.social.instagram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`hidden sm:inline-flex p-1.5 transition-colors ${isTransparent ? 'text-white/90 hover:text-rose-200' : 'text-charcoal hover:text-rose'}`}
-                aria-label="Follow POWER CLOTHES on Instagram"
-                title="Instagram (@power_.clothes)"
-              >
-                <Instagram size={18} />
-              </a>
-              <a
-                href={siteConfig.social.facebook}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`hidden sm:inline-flex p-1.5 transition-colors ${isTransparent ? 'text-white/90 hover:text-rose-200' : 'text-charcoal hover:text-rose'}`}
-                aria-label="Follow POWER CLOTHES on Facebook"
-                title="Facebook Page"
-              >
-                <Facebook size={18} />
-              </a>
-              <span
-                className={`hidden sm:inline-block w-px h-4 mx-0.5 ${isTransparent ? 'bg-white/25' : 'bg-beige-300'}`}
-                aria-hidden="true"
-              />
               <button
                 onClick={toggleSearch}
                 className={`p-2 transition-colors ${isTransparent ? 'text-white hover:text-rose-200' : 'text-charcoal hover:text-rose'}`}
